@@ -1,0 +1,20 @@
+<%- include("header", { title: `December ${entry.day}`, active: "calendar" }) %>
+
+<article class="sheet card sheet--locked">
+    <div class="sheet__mystery"><svg viewBox="0 0 100 92" aria-hidden="true"><use href="#smiley-heart"/></svg></div>
+    <h1 class="sheet__date"><%= weekday %>, December <%= entry.day %></h1>
+    <p class="sheet__line">
+        not yet. this one opens in
+        <span class="tile__countdown" data-seconds="<%= secondsLeft %>"><%= daysLeft %> day<%= daysLeft === 1 ? "" : "s" %></span>
+    </p>
+
+    <div class="joke-box">
+        <span class="forecast__label">a joke while you wait</span>
+        <p class="joke" id="joke"><%= joke ?? "the joke machine is napping. try again in a sec." %></p>
+        <button class="button" type="button" id="anotherJoke">another one</button>
+    </div>
+
+    <a class="back" href="/<%= previewQuery %>">back to the calendar</a>
+</article>
+
+<%- include("footer") %>

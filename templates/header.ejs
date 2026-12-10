@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title><%= title %> · Advent Calendar</title>
+        <link rel="stylesheet" href="/style.css">
+        <script src="/calendar.js" defer></script>
+    </head>
+
+    <body>
+        <%- include("art") %>
+
+        <div class="backdrop" aria-hidden="true">
+            <% for (let row = 0; row < 6; row++) { %>
+                <span><%= row % 2 ? "Calendar Advent Calendar Advent" : "Advent Calendar Advent Calendar" %></span>
+            <% } %>
+        </div>
+
+        <main>
+            <nav class="tabs">
+                <a class="tab<%= active === "calendar" ? " is-active" : "" %>" href="/<%= previewQuery %>">calendar</a>
+                <a class="tab<%= active === "reactions" ? " is-active" : "" %>" href="/reactions<%= previewQuery %>">reactions</a>
+            </nav>

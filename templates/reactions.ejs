@@ -1,0 +1,38 @@
+<%- include("header", { title: "Reactions", active: "reactions" }) %>
+
+<section class="ledger card">
+    <h1 class="sheet__date">every note so far</h1>
+
+    <% if (reactions.length === 0) { %>
+        <p class="sheet__line">nothing yet. open a door and leave the first one.</p>
+    <% } else { %>
+        <div class="table-scroll">
+            <table>
+                <thead>
+                    <tr>
+                        <th>day</th>
+                        <th>treat</th>
+                        <th>from</th>
+                        <th>rating</th>
+                        <th>again?</th>
+                        <th>note</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <% reactions.forEach(reaction => { %>
+                        <tr>
+                            <td><a href="/day/<%= reaction.day %><%= previewQuery %>">Dec <%= reaction.day %></a></td>
+                            <td><%= giftOf[reaction.day] %></td>
+                            <td><%= reaction.name %></td>
+                            <td class="hearts"><%= "♥".repeat(reaction.rating) %></td>
+                            <td><%= reaction.again %></td>
+                            <td><%= reaction.comment %></td>
+                        </tr>
+                    <% }) %>
+                </tbody>
+            </table>
+        </div>
+    <% } %>
+</section>
+
+<%- include("footer") %>

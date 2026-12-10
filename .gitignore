@@ -1,0 +1,4 @@
+node_modules/
+credentialsDontPost/
+.DS_Store
+.gstack/
