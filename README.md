@@ -10,6 +10,6 @@ APIs: Open-Meteo (https://open-meteo.com/), JokeAPI (https://v2.jokeapi.dev/)
 
 Contact Email: aadikr04@umd.edu
 
-Deployed App Link: YOUR_RENDER_LINK
+Deployed App Link: https://advent-calendar-rmsj.onrender.com/
 
 To view the calendar as of a future date, add `?date=YYYY-MM-DD` to the end of any URL. For example, `?date=2026-12-25` opens every door.

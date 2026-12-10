@@ -45,9 +45,11 @@ async function fetchForecast(region) {
    try {
       const response = await fetch(url);
       const json = await response.json();
-      if (!json.error) {
-         forecasts[region] = { fetchedAt: Date.now(), daily: json.daily };
+      if (json.error) {
+         console.log(`Reporting error: Open-Meteo ${response.status} ${json.reason}`);
+         return;
       }
+      forecasts[region] = { fetchedAt: Date.now(), daily: json.daily };
    } catch (error) {
       console.log(`Reporting error: ${error}`);
    }
