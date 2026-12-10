@@ -1,6 +1,4 @@
 const YEAR = 2026;
-const FIRST_DAY = 9;
-const LAST_DAY = 25;
 const TIME_ZONE = "America/New_York";
 const DECEMBER_UTC_OFFSET = "-05:00";
 const MS_PER_DAY = 24 * 60 * 60 * 1000;
@@ -46,4 +44,4 @@ function photoOf(day) {
    return `/images/dec-${String(day).padStart(2, "0")}.jpg`;
 }
 
-module.exports = { FIRST_DAY, LAST_DAY, dateOf, todayOf, previewQueryOf, isLocked, daysUntil, secondsUntil, weekdayOf, photoOf };
+module.exports = { dateOf, todayOf, previewQueryOf, isLocked, daysUntil, secondsUntil, weekdayOf, photoOf };

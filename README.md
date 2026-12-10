@@ -6,7 +6,7 @@ App Description: A December advent calendar that unlocks one treat a day, shows 
 
 YouTube Video Link: https://youtu.be/QKYcSOGrv60
 
-APIs: Open-Meteo (https://open-meteo.com/), JokeAPI (https://v2.jokeapi.dev/)
+APIs: Visual Crossing Weather (https://www.visualcrossing.com/weather-api), JokeAPI (https://v2.jokeapi.dev/)
 
 Contact Email: aadikr04@umd.edu
 

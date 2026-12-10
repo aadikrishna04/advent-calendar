@@ -443,6 +443,11 @@ main {
     font-size: 19px;
     color: var(--ink);
 }
+.forecast__credit {
+    display: block;
+    margin-top: 4px;
+    font-size: 13px;
+}
 .joke {
     margin: 4px 0 14px;
     font-size: 20px;

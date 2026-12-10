@@ -21,6 +21,7 @@
             <span class="forecast__label">the forecast in <%= weather.place %></span>
             <%= weather.description.toLowerCase() %>, <%= weather.high %>&deg; / <%= weather.low %>&deg;,
             <%= weather.rainChance %>% chance of rain
+            <small class="forecast__credit">Weather data provided by <a href="https://www.visualcrossing.com/">Visual Crossing</a></small>
         <% } else { %>
             <span class="forecast__label">the forecast</span>
             not available for this day

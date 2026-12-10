@@ -9,7 +9,6 @@ const express = require("express");
 const app = express();
 const bodyParser = require("body-parser");
 const mongoose = require("mongoose");
-const { loadForecasts } = require("./apis.js");
 
 const portNumber = process.env.PORT ?? 3000;
 
@@ -32,7 +31,6 @@ app.use("/", calendar);
 (async () => {
    try {
       await mongoose.connect(process.env.MONGO_CONNECTION_STRING);
-      loadForecasts();
       app.listen(portNumber);
       console.log(`Server listening at http://localhost:${portNumber}`);
    } catch (err) {
